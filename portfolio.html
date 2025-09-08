@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Our Portfolio - Showcase of residential, commercial, and luxury interior projects by Afric Luxury Interiors & Construction.">
+    <meta name="keywords" content="Afric Luxury, Portfolio, Residential Projects, Commercial Projects, Luxury Interiors, Completed Projects, Before/After, Gallery">
+    <title>Portfolio - Afric Luxury Interiors & Construction</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Pre-loader -->
+    <div id="preloader">
+        <div class="loader"></div>
+        <p>Afric Luxury Loading...</p>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="./assets/logo%201.jpg" alt="Afric Luxury Logo -
+                 Afric Luxury Interiors & Construction" class="logo-img" onerror="this.onerror=null; this.src='./assets/logo.jpg'">
+                <div class="logo-motto">Crafting Elegance, Building Dreams.</div>
+            </div>
+            <button class="hamburger-menu" aria-label="Toggle mobile menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="why-choose-us.html">Why Choose Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <main>
+        <div class="main-content-wrapper">
+            <section id="portfolio" class="container">
+                <h2>A Gallery of Grandeur: Our Distinguished Portfolio</h2>
+                <p class="section-subtitle">Explore our meticulously curated collection of completed projects, each a testament to unparalleled craftsmanship and visionary design.</p>
+                <p class="intro-content">At Afric Luxury, every project is a testament to our dedication to excellence. From sophisticated residential properties to dynamic commercial spaces and opulent luxury interiors, our portfolio showcases our ability to deliver bespoke solutions that not only meet but often exceed our clients' expectations. We invite you to browse through our work and envision the possibilities for your next dream project. Each entry reflects our meticulous attention to detail, innovative design philosophy, and unwavering commitment to quality.</p>
+                <div class="portfolio-categories">
+                    <button class="category-btn active" data-category="all">All Creations</button>
+                    <button class="category-btn" data-category="residential">Residential Sanctuaries</button>
+                    <button class="category-btn" data-category="commercial">Commercial Landmarks</button>
+                    <button class="category-btn" data-category="luxury-interiors">Opulent Interiors</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="residential">
+                        <img src="./assets/r1.jpg" alt="Luxury Bathroom Interior" onerror="this.onerror=null; this.src='./assets/logo.jpg';">
+                        <h3>Serene Bathroom Interior</h3>
+                        <p class="portfolio-description">A serene and luxurious bathroom interior, meticulously designed for ultimate relaxation with modern fixtures and elegant finishes.</p>
+                        <a href="#" class="portfolio-btn" data-project-title="Serene Residential Haven">View Project Details</a>
+                    </div>
+                    <div class="portfolio-item" data-category="commercial">
+                        <img src="./assets/r2.jpg" alt="Elegant Living Room Interior" onerror="this.onerror=null; this.src='./assets/logo.jpg';">
+                        <h3>Elegant Living Room</h3>
+                        <p class="portfolio-description">A sophisticated and inviting living room, blending comfort with contemporary design for an exquisite living experience.</p>
+                        <a href="#" class="portfolio-btn" data-project-title="Dynamic Corporate Workspace">View Project Details</a>
+                    </div>
+                    <div class="portfolio-item" data-category="luxury-interiors">
+                        <img src="./assets/r3.jpg" alt="Modern Kitchen Interior" onerror="this.onerror=null; this.src='./assets/logo.jpg';">
+                        <h3>Modern Kitchen Interior</h3>
+                        <p class="portfolio-description">A state-of-the-art modern kitchen, featuring sleek designs, high-end appliances, and intelligent space utilization for culinary excellence.</p>
+                        <a href="#" class="portfolio-btn" data-project-title="Opulent Interior Design Masterpiece">View Project Details</a>
+                    </div>
+                    <div class="portfolio-item" data-category="residential">
+                        <img src="./assets/r4.jpg" alt="Elegant Modern Kitchen" onerror="this.onerror=null; this.src='./assets/logo.jpg';">
+                        <h3>Elegant Modern Kitchen</h3>
+                        <p class="portfolio-description">An elegant and functional modern kitchen, where innovative design meets practical luxury for a seamless cooking and dining experience.</p>
+                        <a href="#" class="portfolio-btn" data-project-title="Elegant Family Residence">View Project Details</a>
+                    </div>
+                    <div class="portfolio-item" data-category="commercial">
+                        <img src="./assets/r5.jpg" alt="Creative Wall Design" onerror="this.onerror=null; this.src='./assets/logo.jpg';">
+                        <h3>Creative Wall Design</h3>
+                        <p class="portfolio-description">A unique and artistic wall design, incorporating texture and modern aesthetics to create a captivating focal point in any space.</p>
+                        <a href="#" class="portfolio-btn" data-project-title="Chic Retail Environment">View Project Details</a>
+                    </div>
+                    <div class="portfolio-item" data-category="luxury-interiors">
+                        <img src="./assets/r6.jpg" alt="Elegant Interior Design" onerror="this.onerror=null; this.src='./assets/logo.jpg';">
+                        <h3>Elegant Interior Design</h3>
+                        <p class="portfolio-description">An exquisitely crafted elegant interior design, showcasing a harmonious blend of luxurious elements and bespoke artistry.</p>
+                        <a href="#" class="portfolio-btn" data-project-title="Grand Salon Experience">View Project Details</a>
+                    </div>
+                </div>
+                <div class="call-to-action" style="margin-top: 60px;">
+                    <p>Inspired by our artistry? Let's collaborate to create your next extraordinary space.</p>
+                    <a href="contact.html" class="btn">Initiate Your Bespoke Project</a>
+                </div>
+            </section>
+
+            <!-- New Parallax Call to Action Section -->
+            <section id="portfolio-cta" class="parallax-bg" data-bg-image="./assets/8.jpg">
+                <div class="hero-overlay" style="background-color: rgba(0,0,0,0.6);">
+                    <div class="container content-above-overlay">
+                        <h2>Ready to Envision Your Masterpiece?</h2>
+                        <p class="section-subtitle">Our team is dedicated to transforming your ideas into a tangible reality of luxury and elegance. Connect with us today.</p>
+                        <a href="contact.html" class="btn">Schedule a Consultation</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-main">
+            <div class="footer-col company-info">
+                <img src="./assets/logo%201.jpg" alt="Afric Luxury Logo" class="footer-logo">
+                <p class="tagline">Crafting Elegance, Building Dreams.</p>
+                <p class="about-blurb">Afric Luxury Interiors & Construction specializes in creating bespoke luxury spaces and delivering high-end construction projects across Kenya and beyond.</p>
+                <p>&copy; 2025 Afric Luxury Interiors & Construction. All rights reserved.</p>
+            </div>
+            <div class="footer-col quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="why-choose-us.html">Why Choose Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-info">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Ruiru, Kenya</p>
+                <p><i class="fas fa-phone-alt"></i> +254790274288, +254725780382</p>
+                <p><i class="fas fa-envelope"></i> info@africluxuryinteriors.co.ke</p>
+                <div class="footer-social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <button id="backToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Floating Quick Contact Button -->
+    <a href="contact.html" class="quick-contact-btn" aria-label="Quick Contact">
+        <i class="fas fa-comments"></i>
+        <span class="btn-text">Contact Us</span>
+    </a>
+</body>
+</html>

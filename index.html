@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Afric Luxury Interiors & Construction - Building Dreams, Designing Luxury. Premier services in construction, interior design, renovations, and project management.">
+    <meta name="keywords" content="Afric Luxury, Construction, Interior Design, Renovations, Project Management, Luxury Interiors, Residential Construction, Commercial Construction, Design Consultancy">
+    <title>Afric Luxury Interiors & Construction</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Pre-loader -->
+    <div id="preloader">
+        <div class="loader"></div>
+        <p>Afric Luxury Loading...</p>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="./assets/logo%201.jpg" alt="Afric Luxury Logo -
+                 Afric Luxury Interiors & Construction" class="logo-img" onerror="this.onerror=null; this.src='./assets/logo.jpg'">
+                <span class="logo-text"></span>
+                <div class="logo-motto">Crafting Elegance, Building Dreams.</div>
+            </div>
+            <button class="hamburger-menu" aria-label="Toggle mobile menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="why-choose-us.html">Why Choose Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div id="hero-image-background" style="background-image: url('./assets/r7.jpg');"></div>
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h1>Crafting Legacies, Designing Masterpieces</h1>
+                    <p>Where architectural brilliance meets exquisite interior design. Experience unparalleled craftsmanship and innovative solutions tailored to your vision.</p>
+                    <a href="contact.html" class="btn">Envision Your Project / Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="introduction" class="container">
+            <h2>Unveiling Afric Luxury: Your Vision, Our Expertise</h2>
+            <p class="section-subtitle">Where imagination takes form in breathtaking spaces of elegance and enduring quality.</p>
+            <div class="intro-content">
+                <p>Afric Luxury Interiors & Construction is a premier firm dedicated to transforming ambitious visions into tangible realities. With a harmonious blend of innovative design and meticulous construction, we specialize in creating bespoke environments across residential, commercial, and luxury interior sectors. Our commitment to excellence, sustainable practices, and client satisfaction has established us as a leader in delivering projects that are not only aesthetically captivating but also supremely functional and built to last.</p>
+                <p>From the initial conceptualization to the final touches, our integrated approach ensures a seamless and transparent process. We pride ourselves on a collaborative spirit, working closely with each client to understand their unique aspirations and translating them into spaces that inspire. Discover the difference that passion, precision, and a relentless pursuit of perfection can make to your next project.</p>
+                <a href="about.html" class="btn" style="margin-top: 20px;">Journey Through Our Story</a>
+            </div>
+        </section>
+
+        <section id="services-overview" class="container parallax-bg" data-bg-image="./assets/r1.jpg">
+            <h2>The Art of Our Craft: Signature Services</h2>
+            <p class="section-subtitle">A glimpse into how we meticulously bring your architectural and design dreams to life.</p>
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-hard-hat service-icon"></i>
+                    <h3>Architectural Construction & Development</h3>
+                    <p>Building strong foundations and breathtaking structures with precision and integrity.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-couch service-icon"></i>
+                    <h3>Exquisite Interior Styling & Design</h3>
+                    <p>Designing sophisticated and functional interiors that reflect your unique style.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-project-diagram service-icon"></i>
+                    <h3>Strategic Project Management Mastery</h3>
+                    <p>Ensuring seamless execution, on-time delivery, and budget adherence for every project.</p>
+                </div>
+            </div>
+            <a href="services.html" class="btn" style="margin-top: 40px;">Discover Our Full Spectrum of Services</a>
+        </section>
+
+        <section id="featured-projects" class="container">
+            <h2>Showcase of Brilliance: Our Featured Creations</h2>
+            <p class="section-subtitle">Immerse yourself in a curated selection of our most iconic and inspiring achievements.</p>
+            <div class="portfolio-grid">
+                <!-- Dynamically loaded by script.js, showing a selection -->
+            </div>
+            <a href="portfolio.html" class="btn" style="margin-top: 40px;">Explore Our Entire Portfolio</a>
+        </section>
+
+        <!-- Client/Partnership Showcase Section -->
+        <section id="clients" class="container parallax-bg" data-bg-image="./assets/8.jpg">
+            <h2>Our Esteemed Collaborators: Partners in Excellence</h2>
+            <p class="section-subtitle">Proudly showcasing the distinguished clients and partners who trust Afric Luxury for their visionary projects.</p>
+            <div class="clients-grid">
+                <div class="client-logo">
+                    <img data-src="./assets/r1.jpg" alt="Client 1 Logo" class="lazy-load">
+                </div>
+                <div class="client-logo">
+                    <img data-src="./assets/r2.jpg" alt="Client 2 Logo" class="lazy-load">
+                </div>
+                <div class="client-logo">
+                    <img data-src="./assets/r3.jpg" alt="Partner A Logo" class="lazy-load">
+                </div>
+                <div class="client-logo">
+                    <img data-src="./assets/r4.jpg" alt="Client 3 Logo" class="lazy-load">
+                </div>
+                <div class="client-logo">
+                    <img data-src="./assets/r5.jpg" alt="Partner B Logo" class="lazy-load">
+                </div>
+                <div class="client-logo">
+                    <img data-src="./assets/r6.jpg" alt="Client 4 Logo" class="lazy-load">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-main">
+            <div class="footer-col company-info">
+                <img src="./assets/logo%201.jpg" alt="Afric Luxury Logo" class="footer-logo">
+                <p class="tagline">Crafting Elegance, Building Dreams.</p>
+                <p class="about-blurb">Afric Luxury Interiors & Construction specializes in creating bespoke luxury spaces and delivering high-end construction projects across Kenya and beyond.</p>
+                <p>&copy; 2025 Afric Luxury Interiors & Construction. All rights reserved.</p>
+            </div>
+            <div class="footer-col quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="why-choose-us.html">Why Choose Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-info">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Ruiru, Kenya</p>
+                <p><i class="fas fa-phone-alt"></i> +254790274288, +254725780382</p>
+                <p><i class="fas fa-envelope"></i> info@africluxuryinteriors.co.ke</p>
+                <div class="footer-social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <button id="backToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Floating Quick Contact Button -->
+    <a href="contact.html" class="quick-contact-btn" aria-label="Quick Contact">
+        <i class="fas fa-comments"></i>
+        <span class="btn-text">Contact Us</span>
+    </a>
+</body>
+</html>
